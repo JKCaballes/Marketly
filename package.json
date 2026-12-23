@@ -1,0 +1,1 @@
+{"name":"marketly","version":"1.0.0","private":true,"description":"A clean, responsive marketplace storefront prototype.","scripts":{"start":"npx serve .","dev":"npx serve ."}}
